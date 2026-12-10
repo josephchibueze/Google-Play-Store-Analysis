@@ -1,6 +1,6 @@
 # Google-Play-Store-Analysis
 
-📱 Google Play Store Market Analysis | Power BI
+📱 Google Play Store Market Analysis | Power BI: Dashbaord (https://github.com/josephchibueze/Google-Play-Store-Analysis/blob/main/google%20play%20store%20dashboard.png)
 
 📌 **Project Overview**
 
@@ -125,7 +125,7 @@ Developed a reusable Power Query transformation pipeline to support consistent d
 
 🖼️ **Dashboard Preview**
 
-"Google Play Store Dashboard" (images/google-play-dashboard.png)
+"Google Play Store Dashboard" (https://github.com/josephchibueze/Google-Play-Store-Analysis/blob/main/google%20play%20store%20dashboard.png)
 
 📂 **Project Files**
 
@@ -134,7 +134,7 @@ Developed a reusable Power Query transformation pipeline to support consistent d
 
 🔗 **How to Explore the Project**
 
-Download "Google_Play_Store_Analysis.pbix" from this repository to explore the complete Power BI project, including the dataset, data preparation process, DAX measures, dashboard, analytical insights and recommendations.
+Download "https://github.com/josephchibueze/Google-Play-Store-Analysis/blob/main/Google%20playstore.pbix" from this repository to explore the complete Power BI project, including the dataset, data preparation process, DAX measures, dashboard, analytical insights and recommendations.
 
 Open the file using Microsoft Power BI Desktop to interact with the report and examine the underlying analysis.
 
